@@ -1,0 +1,19 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color-scheme: dark; }
+body { min-height: 100vh; background: radial-gradient(circle at top, #1f2937 0%, #0f172a 50%, #020617 100%); display: grid; place-items: center; padding: 1rem; color: #e2e8f0; }
+.app-shell { width: min(100%, 480px); }
+.stopwatch-card { background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 18px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255,255,255,0.02); backdrop-filter: blur(10px); padding: 1.4rem; display: flex; flex-direction: column; align-items: center; gap: 0.8rem; }
+.header-wrap { text-align: center; margin-bottom: 0.4rem; }
+.label { font-size: 0.92rem; letter-spacing: 0.14em; text-transform: uppercase; color: #93c5fd; font-weight: 600; }
+.sub-label { display: block; margin-top: 0.2rem; font-size: 0.78rem; color: #cbd5e1; }
+.timer { font-size: clamp(2rem, 8vw, 3.7rem); font-weight: 700; letter-spacing: 0.05em; padding: 0.6rem 0.8rem; width: 100%; text-align: center; border-radius: 14px; background: linear-gradient(130deg, rgba(30, 58, 138, 0.35), rgba(15, 23, 42, 0.85)); border: 1px solid rgba(147, 197, 253, 0.18); box-shadow: inset 0 -2px 12px rgba(0, 0, 0, 0.2); color: #f8fafc; }
+.controls { display: flex; width: 100%; gap: 0.5rem; }
+.btn { border: none; cursor: pointer; border-radius: 10px; font-size: 0.95rem; font-weight: 600; padding: 0.65rem 0.9rem; transition: transform 0.12s ease, box-shadow 0.2s ease, background 0.2s ease; color: #f8fafc; flex: 1; }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: linear-gradient(135deg, #3b82f6, #2563eb); box-shadow: 0 6px 18px rgba(59, 130, 246, 0.35); }
+.btn-secondary { background: linear-gradient(135deg, #6b7280, #4b5563); box-shadow: 0 6px 18px rgba(107, 114, 128, 0.32); }
+.btn-reset { background: linear-gradient(135deg, #ef4444, #dc2626); box-shadow: 0 6px 18px rgba(239, 68, 68, 0.32); }
+.btn:focus-visible { outline: 2px solid rgba(59, 130, 246, 0.5); outline-offset: 2px; }
+.help { margin-top: 0.3rem; font-size: 0.8rem; color: #cbd5e1; text-align: center; }
+@media (max-width: 400px) { .stopwatch-card { padding: 1rem; } .controls { flex-wrap: wrap; } .btn { padding: 0.6rem; font-size: 0.9rem; } }
